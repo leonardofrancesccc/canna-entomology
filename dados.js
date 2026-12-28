@@ -69,6 +69,13 @@ window.CANNA_DADOS = {
   ],
   materiais: [
     {
+      id:'aline-lima-tese-2026', categoria:'teses', tipo:'TESE DE DOUTORADO', ano:'2026',
+      titulo:'Artropodofauna associada à Cannabis sativa L. no Brasil: diversidade, ocorrência e bases para o manejo integrado de pragas',
+      descricao:'Aline Unes Negromonte Lima (Universidade Federal de Lavras, 2026). Tese que integra revisão científica, levantamentos de artrópodes associados à Cannabis no Brasil, identificação de pragas e inimigos naturais e fundamentos para programas de manejo integrado de pragas. Acesso pelo repositório institucional da UFLA.',
+      url:'https://repositorio.ufla.br/items/71c0925d-780e-4583-a50a-07fc8ab9ce5b',
+      acao:'Acessar tese no repositório', palavras:'UFLA Aline Lima tese doutorado artropodofauna entomofauna Cannabis sativa diversidade ocorrência insetos ácaros inimigos naturais manejo integrado pragas 2026'
+    },
+    {
       id:'ficha-monitoramento', categoria:'fichas', tipo:'PDF ORIGINAL', ano:'2026',
       titulo:'Ficha de monitoramento fitossanitário',
       descricao:'Modelo em branco para observação de organismos, sintomas, ambiente e registros fotográficos. Material educativo preparado para a biblioteca.',
