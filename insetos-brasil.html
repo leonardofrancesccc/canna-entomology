@@ -1,0 +1,126 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#053f3c"><meta name="description" content="Catálogo de registros de insetos associados à Cannabis medicinal no Brasil, incluindo percevejos, lagartas, pulgões e tripes."><meta property="og:title" content="Insetos nos cultivos brasileiros | Canna Entomology"><meta property="og:description" content="Catálogo de registros de insetos associados à Cannabis medicinal no Brasil, incluindo percevejos, lagartas, pulgões e tripes."><meta property="og:type" content="website"><meta property="og:image" content="assets/marca-canna.webp"><link rel="icon" href="assets/favicon.png" type="image/png"><link rel="stylesheet" href="styles.css"><script src="dados.js" defer></script><script src="site.js" defer></script><title>Insetos nos cultivos brasileiros | Canna Entomology</title><style>
+.insect-hero{padding:80px 0 66px;background:linear-gradient(115deg,#043a35,#06604f);color:#fff}
+.insect-hero .kicker{color:#89e6cc}.insect-hero h1{color:#fff;margin:14px 0 19px;max-width:940px;font-size:clamp(2.5rem,5vw,5rem)}.insect-hero h1 em{color:#9af5dc}
+.insect-hero p{max-width:820px;color:#d1e8df;font-size:1.08rem}
+.insect-hero .subtags{display:flex;flex-wrap:wrap;gap:10px;margin-top:27px}.insect-hero .subtags span{padding:5px 13px;border-radius:30px;border:1px solid #67988a;font-weight:700;font-size:.75rem}
+.insect-intro{max-width:850px}.insect-intro p{color:var(--muted)}
+.insect-warning{background:#ecf8f0;border-left:4px solid #07b590;margin:28px 0 30px;padding:16px 20px;color:#3d6056}
+.insect-tools{display:flex;justify-content:space-between;flex-wrap:wrap;align-items:center;gap:14px;margin-bottom:20px}
+.insect-tools input{min-width:270px;flex:1;border:1px solid #d0ded3;border-radius:9px;padding:12px 15px;background:#fff}
+.insect-filters{display:flex;gap:8px;flex-wrap:wrap}
+.insect-filters button{background:white;color:#3f6b60;border:1px solid #c9dbd0;border-radius:30px;padding:10px 14px;font-size:.79rem;font-weight:800}
+.insect-filters button[aria-pressed="true"]{background:#075447;color:#fff;border-color:#075447}
+.insect-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:18px 0 33px}
+.insect-card{display:flex;flex-direction:column;background:#fff;border:1px solid #d9e7de;border-radius:15px;padding:25px}
+.insect-card[hidden]{display:none}.insect-card-top,.insect-card-foot{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.insect-card-top{margin-bottom:18px}.insect-label{font-size:.72rem;border-radius:20px;padding:6px 12px;font-weight:800;color:#047453;background:#e2f8e8}
+.insect-anais{color:#47608b;background:#edf2fd}.insect-pendente{color:#986828;background:#fff2e2}
+.insect-group{font-weight:800;color:#658275;font-size:.76rem}
+.insect-card-title{display:flex;gap:12px;justify-content:space-between}.insect-card-title h3{font-size:1.35rem;margin:0 0 6px}
+.insect-scientific{font-style:italic;color:#038772;font-size:.92rem;margin-bottom:7px}
+.insect-place{font-size:.78rem;color:#6f8b7f;margin-bottom:15px}
+.insect-figure{width:102px;height:95px;object-fit:cover;flex-shrink:0;border-radius:10px}
+.insect-description{color:#486c5e;font-size:.94rem;flex:1}
+.insect-details{margin-top:12px;border-top:1px solid #e1ebe5;border-bottom:1px solid #e1ebe5}
+.insect-details summary{padding:13px 0;cursor:pointer;color:#00775e;font-weight:800;font-size:.85rem}
+.insect-details>div{padding-bottom:13px;color:#547063;font-size:.87rem}
+.insect-details>div p{margin:4px 0 13px}.insect-details b{color:#284c40}
+.insect-card-foot{margin-top:17px;font-size:.75rem;color:#748e80}
+.insect-card-foot a{color:#007b65;font-size:.77rem;font-weight:800}.insect-card-foot a:hover{text-decoration:underline}
+.insect-note{padding:26px;border:1px solid #dae7de;border-radius:14px;background:#f0f7f1;color:#4e6d5e}.insect-note h3{color:#1a503f;margin:0 0 9px}.insect-note p{margin:0}
+@media(max-width:900px){.insect-grid{grid-template-columns:1fr}.insect-hero{padding:58px 0}}
+@media(max-width:450px){.insect-card{padding:19px}.insect-figure{width:78px;height:82px}.insect-tools input{min-width:100%}}
+</style></head><body><a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header"><div class="container header-grid">
+  <a class="brand" href="index.html" aria-label="Canna Entomology — Início"><span class="brand-symbol"><img src="assets/marca-canna.webp" alt=""></span><span class="brand-wordmark">CANNA <strong>ENTOMOLOGY</strong><small>ENTOMOLOGIA APLICADA À CANNABIS</small></span></a>
+  <nav class="desktop-nav" aria-label="Menu principal"><a href="index.html" class="" >Início</a><a href="quem-somos.html" class="" >Quem somos</a><a href="servicos.html" class="" >Serviços</a><a href="publicacoes.html" class="" >Trabalhos publicados</a><a href="insetos-brasil.html" class="active" aria-current="page">Insetos no Brasil</a><a href="materiais.html" class="">Materiais</a></nav>
+  <a class="header-social" data-link="instagram" href="#contato" aria-label="Instagram da Canna Entomology">Instagram <span aria-hidden="true">↗</span></a>
+  <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-controls="nav-mobile" aria-expanded="false"><span></span><span></span><span></span></button>
+</div><nav id="nav-mobile" class="mobile-nav" aria-label="Menu móvel" hidden><a href="index.html" class="" >Início</a><a href="quem-somos.html" class="" >Quem somos</a><a href="servicos.html" class="" >Serviços</a><a href="publicacoes.html" class="" >Trabalhos publicados</a><a href="insetos-brasil.html" class="active" aria-current="page">Insetos no Brasil</a><a href="materiais.html" class="">Materiais</a><a data-link="instagram" href="#contato">Instagram ↗</a></nav></header><main id="conteudo"><section class="insect-hero"><div class="container">
+<span class="kicker">CATÁLOGO CIENTÍFICO · BRASIL</span><h1>Insetos nos <em>cultivos brasileiros.</em></h1>
+<p>Registros da literatura científica e de apresentações sobre insetos associados à Cannabis no Brasil. Cada entrada informa identificação, contexto, limitações e fonte.</p>
+<div class="subtags"><span>Artigos científicos</span><span>Resumos de congresso</span><span>Catálogo em atualização</span></div>
+</div></section>
+<section class="section"><div class="container"><div class="insect-intro">
+<span class="kicker">ENTOMOLOGIA APLICADA</span><h2>Registros com <em>evidência.</em></h2>
+<p>Percevejos, lagartas, pulgões, tripes e cigarrinhas já foram registrados nos estudos consultados. Moscas-brancas aparecem como grupo de interesse, com confirmação específica ainda pendente nas fontes deste catálogo.</p></div>
+<div class="insect-warning"><strong>Importante:</strong> presença, infestação, injúria e importância econômica não são sinônimos. Uma espécie encontrada na planta não exige necessariamente intervenção.</div>
+<div class="insect-tools"><label class="sr-only" for="insect-search">Buscar insetos</label><input id="insect-search" type="search" placeholder="Buscar nome científico, grupo ou local…">
+<div class="insect-filters" aria-label="Filtro por evidência"><button aria-pressed="true" data-insect-filter="todos">Todos</button><button aria-pressed="false" data-insect-filter="artigo">Artigos</button><button aria-pressed="false" data-insect-filter="anais">Anais</button><button aria-pressed="false" data-insect-filter="pendente">Em verificação</button></div></div>
+<p id="insect-count" class="results-label" aria-live="polite">7 registros no catálogo</p>
+<div class="insect-grid" id="insect-list"><article class="insect-card" data-type="artigo">
+<div class="insect-card-top"><span class="insect-label insect-artigo">Artigo científico</span><span class="insect-group">Percevejos</span></div>
+<div class="insect-card-title"><div><h3>Edessa meditabunda</h3><p class="insect-scientific">(Fabricius, 1794)</p><p class="insect-place">Rio de Janeiro · cultivo a céu aberto</p></div></div>
+<p class="insect-description">Adultos, ninfas e posturas registrados em Cannabis. Manchas cloróticas isoladas em folhas e caules foram associadas à alimentação.</p>
+<details class="insect-details"><summary>Monitoramento e limitações</summary><div><b>Monitoramento</b><p>Verificar folhas, caules e posturas, documentando presença e injúrias de maneira independente.</p><b>Limitações da evidência</b><p>Não há nível de ação nem perdas econômicas quantificadas para esse hospedeiro.</p></div></details>
+<div class="insect-card-foot"><span>Hemiptera · Pentatomidae</span><a href="https://doi.org/10.1093/jipm/pmag020" target="_blank" rel="noopener noreferrer">Lima et al., 2026 — insetos sugadores ↗</a></div>
+</article>
+<article class="insect-card" data-type="artigo">
+<div class="insect-card-top"><span class="insect-label insect-artigo">Artigo científico</span><span class="insect-group">Lagartas</span></div>
+<div class="insect-card-title"><div><h3>Spodoptera androgea e S. frugiperda</h3><p class="insect-scientific">Lepidoptera: Noctuidae</p><p class="insect-place">São Paulo · cultivo protegido</p></div></div>
+<p class="insect-description">Larvas associadas principalmente a inflorescências apicais, com perfurações, fezes e lesões internas nos tecidos florais.</p>
+<details class="insect-details"><summary>Monitoramento e limitações</summary><div><b>Monitoramento</b><p>Inspecionar inflorescências e coletar larvas para criação/identificação especializada.</p><b>Limitações da evidência</b><p>O estudo também relata Chloridea cf. virescens, com identificação explicitamente provisória.</p></div></details>
+<div class="insect-card-foot"><span>Lepidoptera · Noctuidae</span><a href="https://doi.org/10.37486/2675-1305.ec08048" target="_blank" rel="noopener noreferrer">Lima et al., 2026 — lagartas Noctuidae ↗</a></div>
+</article>
+<article class="insect-card" data-type="artigo">
+<div class="insect-card-top"><span class="insect-label insect-artigo">Artigo científico</span><span class="insect-group">Pulgões</span></div>
+<div class="insect-card-title"><div><h3>Aphis gossypii</h3><p class="insect-scientific">Glover, 1877</p><p class="insect-place">São Paulo · cultivo protegido</p></div><img class="insect-figure" src="assets/canna-afideos-folha.webp" loading="lazy" alt="Registro fotográfico ilustrativo de pulgões em Cannabis"></div>
+<p class="insect-description">Colônias em folhas, caules e inflorescências, com melada, fumagina e deformações foliares; infestações intensas foram documentadas.</p>
+<details class="insect-details"><summary>Monitoramento e limitações</summary><div><b>Monitoramento</b><p>Inspecionar a face inferior das folhas e as brotações; registrar número de colônias e presença de predadores.</p><b>Limitações da evidência</b><p>A foto ilustrativa do acervo não substitui a identificação taxonômica relatada no artigo.</p></div></details>
+<div class="insect-card-foot"><span>Hemiptera · Aphididae</span><a href="https://doi.org/10.1093/jipm/pmag020" target="_blank" rel="noopener noreferrer">Lima et al., 2026 — insetos sugadores ↗</a></div>
+</article>
+<article class="insect-card" data-type="artigo">
+<div class="insect-card-top"><span class="insect-label insect-artigo">Artigo científico</span><span class="insect-group">Tripes</span></div>
+<div class="insect-card-title"><div><h3>Caliothrips phaseoli</h3><p class="insect-scientific">(Hood, 1912)</p><p class="insect-place">São Paulo · cultivo protegido</p></div></div>
+<p class="insect-description">Ninfas e adultos registrados, associados a pontuações cloróticas, prateamento e excrementos escuros nas folhas.</p>
+<details class="insect-details"><summary>Monitoramento e limitações</summary><div><b>Monitoramento</b><p>Inspecionar folhas do terço inferior, com lupa e coleta de espécimes em lâminas para confirmação.</p><b>Limitações da evidência</b><p>Não há confirmação de transmissão de vírus às plantas estudadas.</p></div></details>
+<div class="insect-card-foot"><span>Thysanoptera · Thripidae</span><a href="https://doi.org/10.1093/jipm/pmag020" target="_blank" rel="noopener noreferrer">Lima et al., 2026 — insetos sugadores ↗</a></div>
+</article>
+<article class="insect-card" data-type="anais">
+<div class="insect-card-top"><span class="insect-label insect-anais">Anais de evento</span><span class="insect-group">Tripes</span></div>
+<div class="insect-card-title"><div><h3>Echinothrips caribbeanus</h3><p class="insect-scientific">Morgan, 1913</p><p class="insect-place">UFV / Adwa Cannabis · ambiente protegido</p></div></div>
+<p class="insect-description">Tripes avaliado em estudo experimental com o ácaro predador Amblyseius tamatavensis, apresentado em 2023 no Simpósio Internacional de Entomologia da UFV.</p>
+<details class="insect-details"><summary>Monitoramento e limitações</summary><div><b>Monitoramento</b><p>Investigar a ocorrência foliar e distinguir tripes e ácaros predadores em avaliações separadas.</p><b>Limitações da evidência</b><p>Resumo em anais de evento; não equivale a recomendação agronômica validada para outros ambientes.</p></div></details>
+<div class="insect-card-foot"><span>Thysanoptera · Thripidae</span><a href="pdfs/resumo-simposio-entomologia-2023.pdf" target="_blank" rel="noopener noreferrer">Francesco et al., 2023 — resumo nos anais ↗</a></div>
+</article>
+<article class="insect-card" data-type="artigo">
+<div class="insect-card-top"><span class="insect-label insect-artigo">Artigo científico</span><span class="insect-group">Cigarrinhas</span></div>
+<div class="insect-card-title"><div><h3>Dalbulus maidis e outras três espécies</h3><p class="insect-scientific">Erythrogonia hertha; Ferrariana trivittata; Sibovia sagata</p><p class="insect-place">São Paulo · cultivo protegido</p></div></div>
+<p class="insect-description">Quatro espécies encontradas na fase adulta. A publicação não encontrou evidências de reprodução em Cannabis, sugerindo visitantes ocasionais.</p>
+<details class="insect-details"><summary>Monitoramento e limitações</summary><div><b>Monitoramento</b><p>Documentar adultos em plantas e armadilhas, preferencialmente com confirmação especializada.</p><b>Limitações da evidência</b><p>Não se pode extrapolar a capacidade vetora em milho ou outras culturas para Cannabis.</p></div></details>
+<div class="insect-card-foot"><span>Hemiptera · Cicadellidae</span><a href="https://doi.org/10.1093/jipm/pmag020" target="_blank" rel="noopener noreferrer">Lima et al., 2026 — insetos sugadores ↗</a></div>
+</article>
+<article class="insect-card" data-type="pendente">
+<div class="insect-card-top"><span class="insect-label insect-pendente">Verificação pendente</span><span class="insect-group">Moscas-brancas</span></div>
+<div class="insect-card-title"><div><h3>Moscas-brancas (Aleyrodidae)</h3><p class="insect-scientific">Espécie a confirmar</p><p class="insect-place">Brasil · inclusão condicionada à comprovação</p></div></div>
+<p class="insect-description">Grupo de interesse para o monitoramento, mas sem espécie identificada nos dois artigos brasileiros utilizados como referências principais deste catálogo.</p>
+<details class="insect-details"><summary>Monitoramento e limitações</summary><div><b>Monitoramento</b><p>Fotografar adultos e ninfas na face inferior das folhas e coletar material para identificação taxonômica.</p><b>Limitações da evidência</b><p>Registro ainda não confirmado no acervo; não atribuir automaticamente exemplares ao complexo Bemisia tabaci.</p></div></details>
+<div class="insect-card-foot"><span>Hemiptera · Aleyrodidae</span><a href="https://doi.org/10.1093/jipm/pmag020" target="_blank" rel="noopener noreferrer">Consulte o escopo dos registros de Lima et al., 2026 ↗</a></div>
+</article></div>
+<p class="empty-state" id="insect-empty" hidden>Nenhum registro corresponde à pesquisa.</p>
+<div class="insect-note"><h3>Critérios de inclusão</h3><p>As referências de artigos e resumos em anais são identificadas separadamente. Quando não existe identificação específica verificável, o registro fica marcado como pendente. A lista será ampliada conforme surgirem novos trabalhos científicos.</p></div>
+</div></section></main>
+<script>
+(function(){
+ const input=document.querySelector('#insect-search');
+ const buttons=[...document.querySelectorAll('[data-insect-filter]')];
+ const cards=[...document.querySelectorAll('.insect-card')];
+ const count=document.querySelector('#insect-count');
+ const empty=document.querySelector('#insect-empty');
+ let type='todos';
+ const norm=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+ function update(){
+   const q=norm(input.value);let visible=0;
+   cards.forEach(card=>{const show=(type==='todos'||card.dataset.type===type)&&norm(card.textContent).includes(q);card.hidden=!show;if(show)visible++;});
+   count.textContent=visible+(visible===1?' registro no catálogo':' registros no catálogo');
+   empty.hidden=visible!==0;
+ }
+ input.addEventListener('input',update);
+ buttons.forEach(b=>b.addEventListener('click',()=>{type=b.dataset.insectFilter;buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));update()}));
+ update();
+})();
+</script><footer class="footer" id="contato"><div class="container footer-grid">
+<div class="footer-main"><div class="footer-brand"><img src="assets/marca-canna.webp" alt=""><span>CANNA<br><strong>ENTOMOLOGY</strong></span></div><p>Divulgação científica e conhecimento aplicado sobre insetos, ácaros, pragas e controle biológico associados à <i>Cannabis</i>.</p></div>
+<div class="footer-col"><h3>Explorar</h3><a href="quem-somos.html">Nossa história</a><a href="servicos.html">Áreas de atuação</a><a href="publicacoes.html">Trabalhos publicados</a><a href="insetos-brasil.html">Insetos nos cultivos brasileiros</a><a href="materiais.html">Biblioteca de materiais</a></div>
+<div class="footer-col"><h3>Contato e comunidade</h3><a data-link="instagram" href="#contato">Instagram ↗</a><a data-link="email" href="#contato">E-mail ↗</a><p>Para conversar sobre conteúdos, capacitações e parcerias científicas, utilize nossos canais oficiais.</p></div>
+</div><div class="container footer-bottom"><span>© <span data-year>2026</span> Canna Entomology • Ciência, observação e sustentabilidade.</span><span>Plataforma de caráter científico e educativo. <a href="materiais.html">Fontes e materiais ↗</a></span></div></footer></body></html>
