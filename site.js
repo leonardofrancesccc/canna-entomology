@@ -75,10 +75,24 @@
     if(poster&&(d.posteres||[]).length){
       poster.replaceChildren();
       (d.posteres||[]).forEach(item => {
-        const div=document.createElement('div');div.className='poster-item';
-        text(div,'p',`${item.ano} · ${item.evento||'Evento científico'}`);
-        div.appendChild(makeLink(item.url,item.titulo+' ↗','poster-link'));
-        poster.appendChild(div);
+        const card=document.createElement('article');card.className='poster-card';
+        if(item.preview && /^assets\/[a-z0-9_./-]+\.webp$/i.test(item.preview)) {
+          const img=document.createElement('img');
+          img.className='poster-preview';img.src=item.preview;
+          img.alt='Página do resumo científico publicado nos anais do evento';
+          img.loading='lazy';card.appendChild(img);
+        } else {
+          const symbol=text(card,'div','▤','poster-placeholder');
+          symbol.setAttribute('aria-hidden','true');
+        }
+        const body=document.createElement('div');body.className='poster-body';
+        text(body,'span',`${item.categoria||'Trabalho em evento'} · ${item.ano}`,'poster-badge');
+        text(body,'h3',item.titulo);
+        text(body,'p',item.evento||'Evento científico','poster-event');
+        if(item.autores)text(body,'p',item.autores,'poster-authors');
+        if(item.descricao)text(body,'p',item.descricao,'poster-description');
+        body.appendChild(makeLink(item.url,(item.acao||'Consultar trabalho')+' ↗','poster-action'));
+        card.appendChild(body);poster.appendChild(card);
       });
     }
   }

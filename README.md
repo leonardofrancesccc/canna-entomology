@@ -54,7 +54,7 @@ O GitHub Pages é adequado a este portal científico/informativo estático. Os t
 ## Qualidade e limites
 
 - As duas publicações científicas apresentadas em `publicacoes` possuem DOI confirmado. Elas integram uma **curadoria de literatura brasileira**, não uma alegação de autoria da Canna Entomology.
-- A área de pôsteres está preparada, mas vazia porque nenhum arquivo de pôster foi fornecido para publicação.
+- A área de apresentações contém o resumo publicado nos anais do VII Simpósio Internacional de Entomologia (2023, p. 58) e um registro institucional do SIA/UFV 2026 (nº 24131). O documento de 2023 é um resumo em anais, não uma reprodução do pôster original; os metadados do registro UFV 2026 ainda exigem conferência no site da instituição.
 - Não contém formulários ou backend, não recebe documentos de pacientes e não coleta dados de saúde.
 - O símbolo usado no site é a imagem enviada pelo usuário em 27/12/2026; não foi redesenhado.
 - As miniaturas de campo foram extraídas do registro visual da página enviado pelo usuário; se for necessário creditá-las individualmente, substitua pelos arquivos fotográficos originais.
@@ -69,3 +69,7 @@ python3 -m http.server 8000
 ```
 
 Acesse `http://localhost:8000`. É possível navegar entre todas as páginas, buscar artigos, filtrar materiais e abrir o PDF demonstrativo sem necessidade de compilação.
+
+### Atualização de apresentações (dezembro de 2026)
+- **2023, VII Simpósio Internacional de Entomologia:** resumo de Leonardo S. Francesco e colaboradores, extraído da página 95 de anais fornecidos pelo autor (página impressa 58). Arquivo: `pdfs/resumo-simposio-entomologia-2023.pdf`.
+- **2026, SIA/UFV:** link do registro nº 24131: https://www3.dti.ufv.br/sia/vicosa/2026/trabalhos/24131. O título e os autores não foram transcritos porque a página específica não pôde ser consultada pela ferramenta de verificação; revisar após abertura do registro.

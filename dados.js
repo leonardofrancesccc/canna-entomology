@@ -32,9 +32,29 @@ window.CANNA_DADOS = {
     }
   ],
   posteres: [
-    /* Adicione, quando tiver arquivo publicado:
-    { titulo:'Título real do trabalho', evento:'Nome do evento', ano:2026, autores:'Autores', url:'pdfs/poster.pdf' }
-    */
+    {
+      id: 'francesco-2023-fitoseideos-tripes',
+      ano: 2023,
+      categoria: 'Resumo em anais',
+      titulo: 'Predatory mites as a biocontrol strategy for thrips in indoor Cannabis sativa L. crops at Neotropics',
+      autores: 'Leonardo S. Francesco; Eugenio E. de Oliveira; André C. Cardoso; Sergio B. F. Rocha; Thiago Svacina',
+      evento: '7th International Symposium of Entomology — UFV, Viçosa (2023)',
+      descricao: 'Resumo publicado nos anais, p. 58 (página 95 do PDF). Apresenta a avaliação de Amblyseius tamatavensis como potencial agente de controle biológico de Echinothrips caribbeanus em Cannabis cultivada em ambiente protegido.',
+      url: 'pdfs/resumo-simposio-entomologia-2023.pdf',
+      preview: 'assets/resumo-simposio-entomologia-2023.webp',
+      acao: 'Consultar resumo nos anais'
+    },
+    {
+      id: 'sia-ufv-2026-24131',
+      ano: 2026,
+      categoria: 'Painel em evento',
+      titulo: 'Trabalho apresentado no SIA/UFV 2026 — registro nº 24131',
+      autores: '',
+      evento: 'Simpósio de Integração Acadêmica — Universidade Federal de Viçosa (2026)',
+      descricao: 'Registro institucional encaminhado para o acervo da Canna Entomology. Título, autoria e arquivo do pôster poderão ser incluídos após conferência dos metadados no registro oficial.',
+      url: 'https://www3.dti.ufv.br/sia/vicosa/2026/trabalhos/24131',
+      acao: 'Consultar registro da UFV'
+    }
   ],
   materiais: [
     {
