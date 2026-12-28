@@ -74,7 +74,7 @@
     const poster=document.querySelector('#poster-list');
     if(poster&&(d.posteres||[]).length){
       poster.replaceChildren();
-      (d.posteres||[]).forEach(item => {
+      [...(d.posteres||[])].sort((a,b)=>Number(b.ano||0)-Number(a.ano||0)).forEach(item => {
         const card=document.createElement('article');card.className='poster-card';
         if(item.preview && /^assets\/[a-z0-9_./-]+\.webp$/i.test(item.preview)) {
           const img=document.createElement('img');
