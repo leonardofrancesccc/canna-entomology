@@ -33,6 +33,17 @@ window.CANNA_DADOS = {
   ],
   posteres: [
     {
+      id: 'conbraf-2024-extratos-criogenicos',
+      ano: 2024,
+      categoria: 'Resumo publicado em anais',
+      titulo: 'Extratos criogênicos de Cannabis sativa L. e potencial uso como ferramenta de controle de Drosophila suzukii',
+      autores: 'Lucas Bretas Barbosa; Pedro Bento da Silva; Leonardo Semençato Francesco; Milton Leoncio Montaño Campaz; Sérgio Barbosa Ferreira Rocha; Eugenio Eduardo de Oliveira',
+      evento: 'VII Congresso Brasileiro de Fitossanidade (CONBRAF) — Viçosa, MG (2024)',
+      descricao: 'Trabalho apresentado em evento científico, com resumo nos anais (página impressa 125; página 127 do PDF). Avaliou extratos criogênicos de Cannabis contra adultos de Drosophila suzukii. Nas condições testadas (3.000 ppm), não foi observada ação inseticida; possíveis efeitos subletais não foram avaliados conclusivamente. A imagem original do pôster não integra este acervo.',
+      url: 'https://conbraf.com.br/wp-content/uploads/2026/12/Anais-Conbraf_2024_Vicosa.pdf#page=127',
+      acao: 'Ler resumo nos anais oficiais'
+    },
+    {
       id: 'francesco-2023-fitoseideos-tripes',
       ano: 2023,
       categoria: 'Resumo em anais',
