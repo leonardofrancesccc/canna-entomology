@@ -30,6 +30,47 @@
 .insect-note{padding:26px;border:1px solid #dae7de;border-radius:14px;background:#f0f7f1;color:#4e6d5e}.insect-note h3{color:#1a503f;margin:0 0 9px}.insect-note p{margin:0}
 @media(max-width:900px){.insect-grid{grid-template-columns:1fr}.insect-hero{padding:58px 0}}
 @media(max-width:450px){.insect-card{padding:19px}.insect-figure{width:78px;height:82px}.insect-tools input{min-width:100%}}
+
+/* TCC da UFV — apresentação do monitoramento */
+.insect-label.insect-tcc{background:#e6f6f2;color:#056b60}
+.field-study{border-top:1px solid #d7e8de;padding-top:80px;padding-bottom:90px;background:#f8faf7}
+.field-study-header{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(290px,.9fr);align-items:center;gap:45px;margin-bottom:30px}
+.field-study-header h2{margin:12px 0 18px;font-size:clamp(2rem,3.2vw,3.25rem)}
+.field-study-header p{color:#587369;line-height:1.75}
+.field-study-figure{margin:0}
+.field-study-figure img{width:100%;max-height:355px;height:310px;object-fit:cover;object-position:center;border-radius:15px}
+.field-study-figure figcaption{margin-top:8px;color:#738a7e;font-size:.72rem}
+.field-study-method{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px;margin-bottom:26px}
+.field-study-method article{padding:15px 19px;border:1px solid #dce9dd;border-radius:11px;background:#fff}
+.field-study-method strong{display:block;font-family:Manrope,sans-serif;color:#064e44;font-size:1.12rem}
+.field-study-method span{display:block;color:#698477;font-size:.76rem}
+.field-study-description{color:#567065;font-size:.9rem;margin-bottom:32px}
+.trap-chart-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.trap-chart{background:#fff;border:1px solid #dbe9df;border-radius:15px;padding:20px 20px 17px;box-shadow:0 12px 30px rgba(10,60,41,.035)}
+.trap-chart.yellow{border-top:5px solid #ecc046}
+.trap-chart.blue{border-top:5px solid #487aaa}
+.trap-chart-title{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.trap-chart-title h3{font-size:1.19rem;margin:0}
+.trap-chart-title span{font-size:.68rem;letter-spacing:.06em;color:#55776b;font-weight:800}
+.trap-chart img{width:100%;height:auto;margin:10px 0 14px;display:block;background:#fff}
+.trap-chart-description{font-size:.83rem;color:#678175;margin:0 0 13px}
+.trap-table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:.79rem}
+.trap-table th{color:#426b60;font-size:.74rem;background:#f2f8f3}
+.trap-table td,.trap-table th{padding:9px 8px;text-align:right;border-bottom:1px solid #e4ece6}
+.trap-table td:first-child,.trap-table th:first-child{text-align:left}
+.trap-table tbody tr:hover{background:#f5faf5}
+.trap-table tfoot th{background:#eaf5ed;color:#123e34;font-weight:800}
+.study-reading{display:grid;grid-template-columns:1fr 1fr;gap:17px;margin-top:25px}
+.study-reading article{padding:20px 24px;border:1px solid #dce9df;border-radius:12px;background:white}
+.study-reading h3{font-size:1.02rem;margin-bottom:8px}
+.study-reading p{font-size:.88rem;color:#617a6f;margin:0}
+.study-source{margin-top:23px;border-left:3px solid #0aa584;padding:11px 18px;color:#576f65;font-size:.81rem}
+.study-source p{margin:0 0 10px;line-height:1.65}
+.study-source a{color:#047863;font-weight:800;border-bottom:1px solid #047863}
+.insect-caption{display:block;font-size:.69rem;color:#5d8070;margin-top:7px}
+@media(max-width:920px){.field-study-header{grid-template-columns:1fr}.trap-chart-grid{grid-template-columns:1fr}.field-study-method{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.field-study-method{grid-template-columns:1fr 1fr}.field-study-method article{padding:11px}.field-study-figure img{height:230px}.trap-chart{padding:13px}.trap-table td,.trap-table th{padding:8px 5px;font-size:.7rem}}
+
 </style></head><body><a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 <header class="site-header"><div class="container header-grid">
   <a class="brand" href="index.html" aria-label="Canna Entomology — Início"><span class="brand-symbol"><img src="assets/marca-canna.webp" alt=""></span><span class="brand-wordmark">CANNA <strong>ENTOMOLOGY</strong><small>ENTOMOLOGIA APLICADA À CANNABIS</small></span></a>
@@ -43,10 +84,10 @@
 </div></section>
 <section class="section"><div class="container"><div class="insect-intro">
 <span class="kicker">ENTOMOLOGIA APLICADA</span><h2>Registros com <em>evidência.</em></h2>
-<p>Percevejos, lagartas, pulgões, tripes e cigarrinhas já foram registrados nos estudos consultados. Moscas-brancas aparecem como grupo de interesse, com confirmação específica ainda pendente nas fontes deste catálogo.</p></div>
+<p>Percevejos, lagartas, pulgões, tripes e cigarrinhas já foram registrados nos estudos consultados. Moscas-brancas também foram registradas até o nível de família em trabalho acadêmico realizado em Viçosa (MG); a espécie permanece não determinada nesse levantamento.</p></div>
 <div class="insect-warning"><strong>Importante:</strong> presença, infestação, injúria e importância econômica não são sinônimos. Uma espécie encontrada na planta não exige necessariamente intervenção.</div>
 <div class="insect-tools"><label class="sr-only" for="insect-search">Buscar insetos</label><input id="insect-search" type="search" placeholder="Buscar nome científico, grupo ou local…">
-<div class="insect-filters" aria-label="Filtro por evidência"><button aria-pressed="true" data-insect-filter="todos">Todos</button><button aria-pressed="false" data-insect-filter="artigo">Artigos</button><button aria-pressed="false" data-insect-filter="anais">Anais</button><button aria-pressed="false" data-insect-filter="pendente">Em verificação</button></div></div>
+<div class="insect-filters" aria-label="Filtro por evidência"><button aria-pressed="true" data-insect-filter="todos">Todos</button><button aria-pressed="false" data-insect-filter="artigo">Artigos</button><button aria-pressed="false" data-insect-filter="anais">Anais</button><button aria-pressed="false" data-insect-filter="tcc">Trabalhos acadêmicos</button></div></div>
 <p id="insect-count" class="results-label" aria-live="polite">7 registros no catálogo</p>
 <div class="insect-grid" id="insect-list"><article class="insect-card" data-type="artigo">
 <div class="insect-card-top"><span class="insect-label insect-artigo">Artigo científico</span><span class="insect-group">Percevejos</span></div>
@@ -64,9 +105,9 @@
 </article>
 <article class="insect-card" data-type="artigo">
 <div class="insect-card-top"><span class="insect-label insect-artigo">Artigo científico</span><span class="insect-group">Pulgões</span></div>
-<div class="insect-card-title"><div><h3>Aphis gossypii</h3><p class="insect-scientific">Glover, 1877</p><p class="insect-place">São Paulo · cultivo protegido</p></div><img class="insect-figure" src="assets/canna-afideos-folha.webp" loading="lazy" alt="Registro fotográfico ilustrativo de pulgões em Cannabis"></div>
+<div class="insect-card-title"><div><h3>Aphis gossypii</h3><p class="insect-scientific">Glover, 1877</p><p class="insect-place">São Paulo · cultivo protegido</p></div><img class="insect-figure" src="assets/aphididae-vicosa-2023.webp" loading="lazy" alt="Pulgões da família Aphididae fotografados em Cannabis em Viçosa; fotografia não determina a espécie"></div>
 <p class="insect-description">Colônias em folhas, caules e inflorescências, com melada, fumagina e deformações foliares; infestações intensas foram documentadas.</p>
-<details class="insect-details"><summary>Monitoramento e limitações</summary><div><b>Monitoramento</b><p>Inspecionar a face inferior das folhas e as brotações; registrar número de colônias e presença de predadores.</p><b>Limitações da evidência</b><p>A foto ilustrativa do acervo não substitui a identificação taxonômica relatada no artigo.</p></div></details>
+<details class="insect-details"><summary>Monitoramento e limitações</summary><div><b>Monitoramento</b><p>Inspecionar a face inferior das folhas e as brotações; registrar número de colônias e presença de predadores.</p><b>Limitações da evidência</b><p>A fotografia cedida para este acervo ilustra Aphididae, sem confirmação de espécie para aqueles exemplares. A identificação como Aphis gossypii se refere aos indivíduos documentados por Lima et al. (2026).</p></div></details>
 <div class="insect-card-foot"><span>Hemiptera · Aphididae</span><a href="https://doi.org/10.1093/jipm/pmag020" target="_blank" rel="noopener noreferrer">Lima et al., 2026 — insetos sugadores ↗</a></div>
 </article>
 <article class="insect-card" data-type="artigo">
@@ -85,21 +126,75 @@
 </article>
 <article class="insect-card" data-type="artigo">
 <div class="insect-card-top"><span class="insect-label insect-artigo">Artigo científico</span><span class="insect-group">Cigarrinhas</span></div>
-<div class="insect-card-title"><div><h3>Dalbulus maidis e outras três espécies</h3><p class="insect-scientific">Erythrogonia hertha; Ferrariana trivittata; Sibovia sagata</p><p class="insect-place">São Paulo · cultivo protegido</p></div></div>
+<div class="insect-card-title"><div><h3>Dalbulus maidis e outras três espécies</h3><p class="insect-scientific">Erythrogonia hertha; Ferrariana trivittata; Sibovia sagata</p><p class="insect-place">São Paulo · cultivo protegido</p></div><img class="insect-figure" src="assets/cicadellidae-vicosa-2023.webp" loading="lazy" alt="Duas imagens de cigarrinhas da família Cicadellidae em folhas de Cannabis, Viçosa MG"></div>
 <p class="insect-description">Quatro espécies encontradas na fase adulta. A publicação não encontrou evidências de reprodução em Cannabis, sugerindo visitantes ocasionais.</p>
 <details class="insect-details"><summary>Monitoramento e limitações</summary><div><b>Monitoramento</b><p>Documentar adultos em plantas e armadilhas, preferencialmente com confirmação especializada.</p><b>Limitações da evidência</b><p>Não se pode extrapolar a capacidade vetora em milho ou outras culturas para Cannabis.</p></div></details>
 <div class="insect-card-foot"><span>Hemiptera · Cicadellidae</span><a href="https://doi.org/10.1093/jipm/pmag020" target="_blank" rel="noopener noreferrer">Lima et al., 2026 — insetos sugadores ↗</a></div>
 </article>
-<article class="insect-card" data-type="pendente">
-<div class="insect-card-top"><span class="insect-label insect-pendente">Verificação pendente</span><span class="insect-group">Moscas-brancas</span></div>
-<div class="insect-card-title"><div><h3>Moscas-brancas (Aleyrodidae)</h3><p class="insect-scientific">Espécie a confirmar</p><p class="insect-place">Brasil · inclusão condicionada à comprovação</p></div></div>
-<p class="insect-description">Grupo de interesse para o monitoramento, mas sem espécie identificada nos dois artigos brasileiros utilizados como referências principais deste catálogo.</p>
-<details class="insect-details"><summary>Monitoramento e limitações</summary><div><b>Monitoramento</b><p>Fotografar adultos e ninfas na face inferior das folhas e coletar material para identificação taxonômica.</p><b>Limitações da evidência</b><p>Registro ainda não confirmado no acervo; não atribuir automaticamente exemplares ao complexo Bemisia tabaci.</p></div></details>
-<div class="insect-card-foot"><span>Hemiptera · Aleyrodidae</span><a href="https://doi.org/10.1093/jipm/pmag020" target="_blank" rel="noopener noreferrer">Consulte o escopo dos registros de Lima et al., 2026 ↗</a></div>
+<article class="insect-card" data-type="tcc">
+<div class="insect-card-top"><span class="insect-label insect-tcc">Trabalho acadêmico · UFV</span><span class="insect-group">Moscas-brancas</span></div>
+<div class="insect-card-title"><div><h3>Moscas-brancas (Aleyrodidae)</h3><p class="insect-scientific">Identificação até família — espécie não determinada</p><p class="insect-place">Viçosa, MG · casa de vegetação · 2023</p></div><img class="insect-figure" src="assets/aleyrodidae-vicosa-2023.webp" loading="lazy" alt="Adultos e ninfas de moscas-brancas na face inferior de folhas de Cannabis, no trabalho realizado em Viçosa"></div>
+<p class="insect-description">Adultos e ninfas de Aleyrodidae foram fotografados em plantas de Cannabis. Em três avaliações com armadilhas adesivas, a família foi registrada nas fases vegetativa, pré-floração e floração.</p>
+<details class="insect-details"><summary>Monitoramento e limitações</summary><div><b>Monitoramento</b><p>Inspecionar a face inferior das folhas e acompanhar capturas de adultos; diferenciar ninfas, ovos e outras estruturas vegetais. Identificação específica exige análise taxonômica.</p><b>Limitações da evidência</b><p>O trabalho acadêmico registra Aleyrodidae, mas não estabelece a espécie. As contagens de adultos capturados não equivalem à densidade de moscas-brancas por planta nem demonstram perdas econômicas.</p></div></details>
+<div class="insect-card-foot"><span>Hemiptera · Aleyrodidae</span><a href="#monitoramento-vicosa">Bastos · FIT 499 / UFV (2023) — ver levantamento ↓</a></div>
 </article></div>
 <p class="empty-state" id="insect-empty" hidden>Nenhum registro corresponde à pesquisa.</p>
-<div class="insect-note"><h3>Critérios de inclusão</h3><p>As referências de artigos e resumos em anais são identificadas separadamente. Quando não existe identificação específica verificável, o registro fica marcado como pendente. A lista será ampliada conforme surgirem novos trabalhos científicos.</p></div>
-</div></section></main>
+<div class="insect-note"><h3>Critérios de inclusão</h3><p>As referências de artigos e resumos em anais são identificadas separadamente. Quando a identificação se restringe à família, isso é indicado sem atribuir uma espécie. A lista será ampliada conforme surgirem novos trabalhos científicos.</p></div>
+</div></section>
+<section class="section field-study" id="monitoramento-vicosa" aria-labelledby="study-title">
+<div class="container">
+  <div class="field-study-header">
+    <div>
+      <span class="kicker">LEVANTAMENTO EM CULTIVO PROTEGIDO · VIÇOSA, MG</span>
+      <h2 id="study-title">O que foi capturado nas <em>armadilhas adesivas?</em></h2>
+      <p>Reconstituição gráfica de dados do estudo acadêmico de <strong>João Victor Afini Bastos</strong>, realizado com <i>Cannabis sativa</i> em casa de vegetação na Universidade Federal de Viçosa, durante 2023. Foram avaliadas quatro famílias de insetos em três estádios de desenvolvimento.</p>
+    </div>
+    <figure class="field-study-figure"><img src="assets/monitoramento-estufa-vicosa-2023.webp" loading="lazy" alt="Vista interna da casa de vegetação da pesquisa na UFV, com plantas de Cannabis e armadilhas adesivas amarelas e azuis instaladas"><figcaption>Casa de vegetação em Viçosa (MG), com armadilhas adesivas amarelas e azuis. Foto do acervo apresentado no estudo.</figcaption></figure>
+  </div>
+  <div class="field-study-method" aria-label="Características da amostragem">
+    <article><strong>160 plantas</strong><span>no cultivo experimental</span></article>
+    <article><strong>24 armadilhas</strong><span>por avaliação: 12 amarelas e 12 azuis</span></article>
+    <article><strong>7 dias</strong><span>de exposição por etapa</span></article>
+    <article><strong>30 · 50 · 85 DAP</strong><span>vegetativo, pré-floração e floração</span></article>
+  </div>
+  <p class="field-study-description">Os gráficos apresentam <strong>números absolutos de insetos capturados</strong> por família e por etapa. As cores das barras representam as famílias taxonômicas, não as cores das armadilhas. Cada gráfico utiliza sua própria escala vertical; compare os valores numéricos, e não somente a altura das barras.</p>
+  <div class="trap-chart-grid">
+    <article class="trap-chart yellow" aria-labelledby="yellow-title">
+      <div class="trap-chart-title"><h3 id="yellow-title">Armadilhas amarelas</h3><span>4.952 indivíduos no total</span></div>
+      <img src="assets/capturas-armadilhas-amarelas-vicosa-2023.svg" loading="lazy" alt="Gráfico de barras empilhadas das armadilhas amarelas. Totais: 354 aos 30 DAP, 1.026 aos 50 DAP e 3.572 aos 85 DAP; predominância de Aleyrodidae na última avaliação.">
+      <p class="trap-chart-description">Número de indivíduos capturados em 12 armadilhas amarelas por etapa.</p>
+      <table class="trap-table"><thead><tr><th scope="col">Família</th><th scope="col">30 DAP</th><th scope="col">50 DAP</th><th scope="col">85 DAP</th></tr></thead>
+      <tbody>
+      <tr><td>Aleyrodidae</td><td>38</td><td>649</td><td>3.551</td></tr>
+      <tr><td>Aphididae</td><td>17</td><td>209</td><td>10</td></tr>
+      <tr><td>Cicadellidae</td><td>298</td><td>159</td><td>11</td></tr>
+      <tr><td>Thripidae</td><td>1</td><td>9</td><td>0</td></tr>
+      </tbody><tfoot><tr><th scope="row">Total</th><th>354</th><th>1.026</th><th>3.572</th></tr></tfoot></table>
+    </article>
+    <article class="trap-chart blue" aria-labelledby="blue-title">
+      <div class="trap-chart-title"><h3 id="blue-title">Armadilhas azuis</h3><span>266 indivíduos no total</span></div>
+      <img src="assets/capturas-armadilhas-azuis-vicosa-2023.svg" loading="lazy" alt="Gráfico de barras empilhadas das armadilhas azuis. Totais: 144 aos 30 DAP, 94 aos 50 DAP e 28 aos 85 DAP; maior captura de Cicadellidae nas duas primeiras etapas.">
+      <p class="trap-chart-description">Número de indivíduos capturados em 12 armadilhas azuis por etapa.</p>
+      <table class="trap-table"><thead><tr><th scope="col">Família</th><th scope="col">30 DAP</th><th scope="col">50 DAP</th><th scope="col">85 DAP</th></tr></thead>
+      <tbody>
+      <tr><td>Aleyrodidae</td><td>16</td><td>12</td><td>21</td></tr>
+      <tr><td>Aphididae</td><td>9</td><td>29</td><td>4</td></tr>
+      <tr><td>Cicadellidae</td><td>116</td><td>47</td><td>1</td></tr>
+      <tr><td>Thripidae</td><td>3</td><td>6</td><td>2</td></tr>
+      </tbody><tfoot><tr><th scope="row">Total</th><th>144</th><th>94</th><th>28</th></tr></tfoot></table>
+    </article>
+  </div>
+  <div class="study-reading">
+    <article><h3>Principais observações</h3><p>Nas armadilhas amarelas, <i>Cicadellidae</i> foi mais abundante aos 30 DAP, enquanto <i>Aleyrodidae</i> predominou aos 50 e 85 DAP. Nas azuis, <i>Cicadellidae</i> predominou aos 30 e 50 DAP, e <i>Aleyrodidae</i> aos 85 DAP.</p></article>
+    <article><h3>O que não é possível concluir</h3><p>As capturas refletem atividade e resposta às armadilhas, não a densidade de insetos por planta. O estudo corresponde a um cultivo e a um ciclo; não demonstra que a fenologia causou as diferenças nem fornece limiares de ação para outras condições.</p></article>
+  </div>
+  <div class="study-source">
+    <p><strong>Fonte dos dados e fotografias:</strong> BASTOS, João Victor Afini. <i>Entomofauna associada ao cultivo de Cannabis sativa L. em ambiente protegido, em Viçosa – MG</i>. Trabalho acadêmico FIT 499, Universidade Federal de Viçosa. Coletas realizadas em 2023; resultados nas páginas 14–16 do documento fornecido. Orientação: Eugênio Eduardo de Oliveira; coorientação: Leonardo Semençato Francesco e Sérgio Barbosa Ferreira Rocha.</p>
+    <p>Os gráficos foram redesenhados a partir dos valores informados no trabalho. Identificações apresentadas em nível de <strong>família</strong>, não de espécie. <a href="dados/monitoramento-vicosa-2023.csv" download>Baixar tabela de dados (CSV) ↗</a></p>
+  </div>
+</div>
+</section>
+</main>
 <script>
 (function(){
  const input=document.querySelector('#insect-search');
